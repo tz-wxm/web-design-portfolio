@@ -1,0 +1,219 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* General styling */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    background: url("images/background.jpeg") no-repeat center center fixed;
+    background-size: cover;
+}
+
+body {
+    font-family: "Roboto", sans-serif;
+    font-size: 18px;
+    color: #03045E;
+    margin: 8px;
+}
+
+/* Main page container */
+#wrap {
+    border: solid 1px black;
+    background-color: rgba(255, 255, 255, 0.5);
+    width: 90%;
+    max-width: 1024px;
+    margin: 0 auto;
+    padding: 15px;
+}
+
+header {
+    border: solid 1px black;
+}
+
+/* Navigation */
+nav ul {
+    border: solid 1px red;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+
+    display: flex;
+    justify-content: center;
+}
+
+nav ul li {
+    border: solid 1px green;
+    flex: 0 1 200px;
+    min-width: 0;
+    height: 40px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Main content */
+main {
+    display: flex;
+    align-items: stretch;
+}
+
+aside, article {
+    width: 50%;
+    min-width: 0;
+    text-align: center;
+    border: solid 1px black;
+}
+
+aside {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+article {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* YouTube video */
+article iframe {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    border: 0;
+}
+
+/* About page only */
+.aboutMain {
+    flex-direction: column;
+    align-items: center;
+}
+
+.aboutMain aside, .aboutMain article {
+    width: 100%;
+}
+
+.nyuPhoto {
+    display: block;
+    width: 60%;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+}
+
+.aboutMain article table {
+    width: 100%;
+}
+
+/* Contact form */
+article form {
+    width: 100%;
+}
+
+article table {
+    width: 100%;
+}
+
+article input,
+article select,
+article textarea {
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+/* Footer */
+footer {
+    display: flex;
+    border: solid 1px red;
+}
+
+footer section {
+    border: solid 1px black;
+    flex: 1 1 50%;
+    min-width: 0;
+}
+
+/* Google Maps */
+#map iframe {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: 300px;
+    border: 0;
+}
+
+/* Social media icons */
+#socialMedia {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+#socialMedia img {
+    width: 30px;
+    height: auto;
+}
+
+/* Unvisited links */
+a:link {
+    color: #03045E;
+}
+
+/* Visited links */
+a:visited {
+    color: purple;
+}
+
+/* Keyboard focus */
+a:focus {
+    outline: 2px solid blue;
+}
+
+/* Mouse hover */
+a:hover {
+    color: #0077B6;
+}
+
+/* While clicking */
+a:active {
+    color: red;
+}
+
+/* Responsive layout */
+@media (max-width: 700px) {
+    main {
+        flex-direction: column;
+    }
+
+    aside, article {
+        width: 100%;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+    }
+
+    nav ul li {
+        flex: 1 1 120px;
+    }
+
+    footer {
+        flex-direction: column;
+    }
+
+    footer section {
+        width: 100%;
+        flex: none;
+    }
+
+    .nyuPhoto {
+        width: 90%;
+    }
+}

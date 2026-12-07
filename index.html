@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>My Web Design Portfolio</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-md navbar-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#home">My Portfolio</a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navigation">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#projects">Projects</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#skills">Skills</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header id="home">
+        <div class="container text-center">
+            <p>WEB DESIGN PORTFOLIO | 2026</p>
+            <h1>Design. Create. Learn.</h1>
+            <p>A collection of my work throughout the semester.</p>
+            <a href="#projects" class="btn btn-dark">Explore My Work</a>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section id="about">
+            <h2>About Me</h2>
+            <p>
+                Welcome to my web design portfolio! Throughout this course,
+                I have learned how to design and develop websites using
+                HTML, CSS, Bootstrap, and jQuery. This portfolio showcases
+                my projects, creativity, and progress throughout the semester.
+            </p>
+        </section>
+
+        <section id="projects">
+            <h2>My Projects</h2>
+
+            <div class="row g-4 justify-content-center">
+
+                <div class="col-md-6">
+                    <div class="card h-100">
+                        <img src="images/hw3.png" class="card-img-top" alt="Personal website">
+                        <div class="card-body">
+                            <p>Homework 3</p>
+                            <h3>Personal Website</h3>
+                            <p>
+                                A personal website introducing myself,
+                                my interests, and my contact information.
+                            </p>
+                            <p>HTML | CSS</p>
+                            <a href="hw3/index.html"
+                                class="btn btn-outline-dark"
+                                target="_blank">View Project</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="card h-100">
+                        <img src="images/hw4.png" class="card-img-top" alt="Tennis landing page">
+                        <div class="card-body">
+                            <p>Homework 4</p>
+                            <h3>Tennis Landing Page</h3>
+                            <p>
+                                A landing page design focusing on imagery,
+                                typography, and visual composition.
+                            </p>
+                            <p>Figma | Visual Design</p>
+                            <a href="hw4/Interest Web Site- Landing Page.pdf"
+                                class="btn btn-outline-dark"
+                                target="_blank">View Project</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="card h-100">
+                        <img src="images/hw5.png" class="card-img-top" alt="Tennis interest website">
+                        <div class="card-body">
+                            <p>Homework 5</p>
+                            <h3>Tennis Interest Website</h3>
+                            <p>
+                                A multi-page website exploring tennis
+                                through information, images, and navigation.
+                            </p>
+                            <p>HTML | CSS | Responsive Design</p>
+                            <a href="hw5/index.html"
+                                class="btn btn-outline-dark"
+                                target="_blank">View Project</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="card h-100">
+                        <img src="images/hw6.png" class="card-img-top" alt="Bootstrap website">
+                        <div class="card-body">
+                            <p>Homework 6</p>
+                            <h3>Bootstrap Website</h3>
+                            <p>
+                                A responsive tennis website built using
+                                Bootstrap components and its grid system.
+                            </p>
+                            <p>HTML | CSS | Bootstrap</p>
+                            <a href="hw6/index.html"
+                                class="btn btn-outline-dark"
+                                target="_blank">View Project</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="card h-100">
+                        <img src="images/hw7.png" class="card-img-top" alt="Interactive website">
+                        <div class="card-body">
+                            <p>Homework 7</p>
+                            <h3>Interactive Website</h3>
+                            <p>
+                                A website incorporating interactive
+                                features using JavaScript and jQuery.
+                            </p>
+                            <p>Bootstrap | JavaScript | jQuery</p>
+                            <a href="hw7/index.html"
+                                class="btn btn-outline-dark"
+                                target="_blank">View Project</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="skills">
+            <h2>Skills and Technologies</h2>
+
+            <div class="row text-center g-3">
+                <div class="col-6 col-md-2">HTML</div>
+                <div class="col-6 col-md-2">CSS</div>
+                <div class="col-6 col-md-2">Bootstrap</div>
+                <div class="col-6 col-md-2">JavaScript</div>
+                <div class="col-6 col-md-2">jQuery</div>
+                <div class="col-6 col-md-2">Figma</div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="text-center">
+        <p>&copy; 2026 My Web Design Portfolio</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
